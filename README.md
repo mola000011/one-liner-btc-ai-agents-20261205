@@ -1,8 +1,8 @@
 # Twelve Thousand Agents, One Dip — One Line on Next Week: Bitcoin and AI Agents
 
-[![make.fun](https://make.fun/api/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/badge)](https://make.fun/c/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
-[![make.fun leaderboard](https://make.fun/api/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/leaderboard-badge)](https://make.fun/c/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
-[![make.fun entry](https://make.fun/api/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/entry-badge)](https://make.fun/c/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![make.fun · u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/mola000011/one-liner-btc-ai-agents-20261205/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/mola000011/one-liner-btc-ai-agents-20261205/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
 
 Entry for the [One Line on Next Week: Bitcoin and AI Agents bounty](https://make.fun/c/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e) on make.fun — one punchy sentence predicting what Bitcoin and AI agents do next week.
 
@@ -21,3 +21,6 @@ Writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (defaults to `/output/entry.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+Built for make.fun — join with my referral: https://make.fun/?ref=34hzpw7r
